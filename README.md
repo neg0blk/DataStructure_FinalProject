@@ -1,4 +1,4 @@
-# DataStructure_FinalProject
+# ProjetoFinal_Estrutura_de_Dados
 ## Estruturas de Dados em C
 
 Implementações de estruturas de dados em linguagem C, feitas na disciplina de **Estruturas de Dados (EDD)** da Uespi. Cada estrutura fica em um par de arquivos: o `.h` com as declarações e o `.c` com a implementação.
