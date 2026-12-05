@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\main.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\main.c",
+  "file": "C:/Users/jv161/Downloads/edd/main.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\PilhaDin.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\PilhaDin.c",
+  "file": "C:/Users/jv161/Downloads/edd/PilhaDin.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/PilhaDin.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\ListaDinEncadDupla.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\ListaDinEncadDupla.c",
+  "file": "C:/Users/jv161/Downloads/edd/ListaDinEncadDupla.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/ListaDinEncadDupla.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\ArvoreBinaria.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\ArvoreBinaria.c",
+  "file": "C:/Users/jv161/Downloads/edd/ArvoreBinaria.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/ArvoreBinaria.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\Fila_Prio.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\Fila_Prio.c",
+  "file": "C:/Users/jv161/Downloads/edd/Fila_Prio.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/Fila_Prio.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\Fila_Din.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\Fila_Din.c",
+  "file": "C:/Users/jv161/Downloads/edd/Fila_Din.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/Fila_Din.c.obj"
+},
+{
+  "directory": "C:/Users/jv161/Downloads/edd/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.2\\bin\\mingw\\bin\\gcc.exe\" -IC:/Users/jv161/Downloads/edd/. -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\edd.dir\\Tabela_Hash.c.obj -c C:\\Users\\jv161\\Downloads\\edd\\Tabela_Hash.c",
+  "file": "C:/Users/jv161/Downloads/edd/Tabela_Hash.c",
+  "output": "C:/Users/jv161/Downloads/edd/cmake-build-debug/CMakeFiles/edd.dir/Tabela_Hash.c.obj"
+}
+]
